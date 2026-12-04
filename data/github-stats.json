@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:46:55.817Z",
+  "generated_at": "2026-12-04T02:01:38.252Z",
   "repos": {
     "mael-zys/t2m-gpt": {
       "stars": 786,
@@ -7,7 +7,7 @@
       "url": "https://github.com/Mael-zys/T2M-GPT"
     },
     "intellindust-ai-lab/edgecrafter": {
-      "stars": 387,
+      "stars": 388,
       "forks": 52,
       "url": "https://github.com/Intellindust-AI-Lab/EdgeCrafter"
     },
@@ -22,7 +22,7 @@
       "url": "https://github.com/Intellindust-AI-Lab/SUREPlus"
     },
     "intellindust-ai-lab/ft-fsod": {
-      "stars": 64,
+      "stars": 65,
       "forks": 6,
       "url": "https://github.com/Intellindust-AI-Lab/FT-FSOD"
     },
@@ -52,7 +52,7 @@
       "url": "https://github.com/Intellindust-AI-Lab/DEIMv2"
     },
     "shihuahuang95/deim": {
-      "stars": 1665,
+      "stars": 1664,
       "forks": 209,
       "url": "https://github.com/Intellindust-AI-Lab/DEIM"
     },
@@ -87,13 +87,13 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14234,
-      "forks": 2716,
+      "stars": 14235,
+      "forks": 2720,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
     "dulucas/simlpe": {
       "stars": 171,
-      "forks": 28,
+      "forks": 29,
       "url": "https://github.com/dulucas/siMLPe"
     },
     "yingyichen-cyy/nested-co-teaching": {
