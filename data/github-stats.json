@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:53:40.332Z",
+  "generated_at": "2026-12-08T11:53:52.718Z",
   "repos": {
     "mael-zys/t2m-gpt": {
       "stars": 786,
@@ -27,7 +27,7 @@
       "url": "https://github.com/Intellindust-AI-Lab/FT-FSOD"
     },
     "wleilei/ov-deim": {
-      "stars": 53,
+      "stars": 55,
       "forks": 3,
       "url": "https://github.com/wleilei/OV-DEIM"
     },
@@ -47,17 +47,17 @@
       "url": "https://github.com/NiFangBaAGe/Explicit-Visual-Prompt"
     },
     "intellindust-ai-lab/deimv2": {
-      "stars": 2128,
+      "stars": 2129,
       "forks": 221,
       "url": "https://github.com/Intellindust-AI-Lab/DEIMv2"
     },
     "shihuahuang95/deim": {
-      "stars": 1664,
+      "stars": 1665,
       "forks": 209,
       "url": "https://github.com/Intellindust-AI-Lab/DEIM"
     },
     "yutingli0606/htr-vt": {
-      "stars": 139,
+      "stars": 140,
       "forks": 19,
       "url": "https://github.com/Intellindust-AI-Lab/HTR-VT"
     },
@@ -87,8 +87,8 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14236,
-      "forks": 2723,
+      "stars": 14237,
+      "forks": 2722,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
     "dulucas/simlpe": {
