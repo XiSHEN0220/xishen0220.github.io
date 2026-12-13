@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:38:23.368Z",
+  "generated_at": "2026-12-13T14:29:42.350Z",
   "repos": {
     "mael-zys/t2m-gpt": {
       "stars": 786,
@@ -7,7 +7,7 @@
       "url": "https://github.com/Mael-zys/T2M-GPT"
     },
     "intellindust-ai-lab/edgecrafter": {
-      "stars": 388,
+      "stars": 389,
       "forks": 52,
       "url": "https://github.com/Intellindust-AI-Lab/EdgeCrafter"
     },
@@ -52,7 +52,7 @@
       "url": "https://github.com/Intellindust-AI-Lab/DEIMv2"
     },
     "shihuahuang95/deim": {
-      "stars": 1667,
+      "stars": 1668,
       "forks": 210,
       "url": "https://github.com/Intellindust-AI-Lab/DEIM"
     },
@@ -87,8 +87,8 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14238,
-      "forks": 2729,
+      "stars": 14241,
+      "forks": 2731,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
     "dulucas/simlpe": {
