@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:29:42.350Z",
+  "generated_at": "2026-12-14T15:45:19.796Z",
   "repos": {
     "mael-zys/t2m-gpt": {
       "stars": 786,
@@ -7,7 +7,7 @@
       "url": "https://github.com/Mael-zys/T2M-GPT"
     },
     "intellindust-ai-lab/edgecrafter": {
-      "stars": 389,
+      "stars": 391,
       "forks": 52,
       "url": "https://github.com/Intellindust-AI-Lab/EdgeCrafter"
     },
@@ -32,7 +32,7 @@
       "url": "https://github.com/wleilei/OV-DEIM"
     },
     "intellindust-ai-lab/fsod-vfm": {
-      "stars": 106,
+      "stars": 107,
       "forks": 6,
       "url": "https://github.com/Intellindust-AI-Lab/FSOD-VFM"
     },
@@ -47,17 +47,17 @@
       "url": "https://github.com/NiFangBaAGe/Explicit-Visual-Prompt"
     },
     "intellindust-ai-lab/deimv2": {
-      "stars": 2131,
+      "stars": 2132,
       "forks": 222,
       "url": "https://github.com/Intellindust-AI-Lab/DEIMv2"
     },
     "shihuahuang95/deim": {
-      "stars": 1668,
+      "stars": 1669,
       "forks": 210,
       "url": "https://github.com/Intellindust-AI-Lab/DEIM"
     },
     "yutingli0606/htr-vt": {
-      "stars": 140,
+      "stars": 141,
       "forks": 19,
       "url": "https://github.com/Intellindust-AI-Lab/HTR-VT"
     },
@@ -87,8 +87,8 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14241,
-      "forks": 2731,
+      "stars": 14245,
+      "forks": 2730,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
     "dulucas/simlpe": {
