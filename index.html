@@ -16,9 +16,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css?v=20260710a">
+  <link rel="stylesheet" href="stylesheet.css?v=20261216b">
   <link rel="icon" type="image/png" href="images/web_icon.jpeg">
-  <script src="site.js?v=20260904a" defer></script>
+  <script src="site.js?v=20261216b" defer></script>
 
 
 </head>
@@ -71,7 +71,7 @@
             <p id="bio-3">
               If you are interested in internships focused on AI safety and efficient training for real-time vision, feel free to reach out.
             </p>
-            <p class="last-update" id="last-update-text">(Last update: 2026-09-04)</p>
+            <p class="last-update" id="last-update-text">(Last update: 2026-12-16)</p>
             <div class="now-building">
               <p class="now-title" id="now-title-text">Now Building</p>
               <p class="now-body" id="now-body-text">Robust and efficient open-world vision models for real-time edge deployment, currently focused on next-generation edge vision models.</p>
@@ -96,6 +96,21 @@
 
         <ul class="news-list" style="list-style:none; padding-left:0; line-height:1.6; font-size:1em;">
         <li class="hot-news">
+          <b style="background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);">09 / 12 / 2026</b>&emsp;
+          <a href="https://intellindust-ai-lab.github.io/projects/H2-DETR/">H2-DETR</a>: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection is now available on <a href="https://arxiv.org/abs/2612.14489">arXiv</a>.
+        </li>
+
+        <li>
+          <b style="background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);">24 / 11 / 2026</b>&emsp;
+          <a href="https://siruuui.github.io/LoopDVR/">LoopDVR</a>: Looped Transformer for Efficient Dense Visual Recognition is now available on <a href="https://arxiv.org/abs/2611.32067">arXiv</a>.
+        </li>
+
+        <li>
+          <b style="background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);">22 / 09 / 2026</b>&emsp;
+          <a href="https://intellindust-ai-lab.github.io/projects/GTR/">GTR</a>: Gated Token Recurrence for Efficient Dense Prediction is now available on <a href="https://arxiv.org/abs/2609.26590">arXiv</a>.
+        </li>
+
+        <li>
           <b style="background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);">04 / 09 / 2026</b>&emsp;
            <a href="https://github.com/Mael-zys/Mael-zys.github.io/blob/master/T2M-GPT/T2M-GPT%2B.pdf">Text-to-Motion Generation With Discrete Representations and Large Language Models (T2M-GPT+)</a> has been accepted for publication in TPAMI, 2026.
         </li>
@@ -115,6 +130,10 @@
            Two papers (<a href="https://intellindust-ai-lab.github.io/projects/FT-FSOD/">HED</a> and <a href="https://walker1126.github.io/MoVie-project/">MoVie</a>) are accepted by CVPR 2026. <a href="https://arxiv.org/abs/2603.28182">HED</a> and <a href="https://intellindust-ai-lab.github.io/projects/SUREPlus/">SURE+</a> are now available on arXiv.
         </li>
 
+        </ul>
+        <div id="more">
+        <ul class="news-list news-list-more">
+
         <li>
           <b style="background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);">07 / 03 / 2026</b>&emsp;
            <a href="https://wleilei.github.io/ov-deim-project-page/">OV-DEIM: Real-time DETR-Style Open-Vocabulary Object Detection with GridSynthetic Augmentation</a> is now available on <a href="https://arxiv.org/abs/2603.07022">arXiv</a>, with <a href="https://github.com/wleilei/OV-DEIM">code and pretrained models</a> released.
@@ -129,10 +148,6 @@
           <b style="background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);">26 / 11 / 2025</b>&emsp;
            <a href="https://pokerman8.github.io/SKEL-CF/">SKEL-CF</a> is now available on arXiv.
         </li>
-
-        </ul>
-        <div id="more">
-        <ul class="news-list news-list-more">
 
         <li>
           <b style="background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);">20 / 11 / 2025</b>&emsp;
@@ -267,6 +282,100 @@
         </tbody></table>
 
         <table id="publication-list" aria-label="Publications"><tbody>
+
+            <tr>
+            <td>
+              <a class="paper-demo" href="https://arxiv.org/pdf/2612.14489#page=15">
+                <!-- Figure S1, H2-DETR-X predictions with animated detail magnification. -->
+                <picture>
+                  <source media="(prefers-reduced-motion: reduce)" srcset="images/web/h2-detr.webp">
+                  <img src="images/web/h2-detr.gif" width="480" height="320" loading="lazy" decoding="async"
+                    alt="H2-DETR-X small-object detections in three scenes, with magnified details from Figure S1">
+                </picture>
+              </a>
+            </td>
+            <td>
+              <a href="https://intellindust-ai-lab.github.io/projects/H2-DETR/">
+                <span class="paper-title">H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection</span>
+              </a>
+              <br>
+              <a href="https://capsule2077.github.io/">Longfei Liu</a><sup>*</sup>,
+              <a href="https://yutingli0606.github.io/">Yuting Li</a><sup>*</sup>,
+              <a href="https://fengzheai.com/">Zhe Feng</a>,
+              <a href="https://openreview.net/profile?id=~Ke_Ye2">Ke Ye</a>,
+              <a href="https://openreview.net/profile?id=~Shixiong_Kai1">Shixiong Kai</a>,
+              <a href="https://dexiong.me/">Dexiong Chen</a>,
+              <a href="https://mifa.sjtu.edu.cn/~weiranhuang/">Weiran Huang</a>,
+              <a href="https://xuanlong-yu.github.io/">Xuanlong Yu</a>,
+              <strong>Xi Shen</strong><sup>+</sup>
+              <br>
+              <em>arXiv</em>, 2026
+              <br>
+              <a href="https://intellindust-ai-lab.github.io/projects/H2-DETR/">[Project page]</a> &nbsp;
+              <a href="https://arxiv.org/pdf/2612.14489">[PDF]</a> &nbsp;
+              <a href="https://github.com/Intellindust-AI-Lab/H2-DETR">[Code (GitHub)]</a> &nbsp;
+              <a class="github-button" translate="no" lang="en" href="https://github.com/Intellindust-AI-Lab/H2-DETR" data-icon="octicon-star" data-size="medium" data-show-count="true" data-stars="60"><span class="star-label">Star</span><span class="star-value">60</span></a>
+            </td>
+            </tr>
+
+            <tr>
+            <td>
+              <a class="paper-demo" href="https://siruuui.github.io/LoopDVR/#following-the-loop">
+                <video muted loop playsinline preload="none" poster="images/web/loopdvr.webp" src="images/web/loopdvr.mp4"
+                  aria-label="LoopDVR attention maps across loops and final instance segmentation"></video>
+              </a>
+            </td>
+            <td>
+              <a href="https://siruuui.github.io/LoopDVR/">
+                <span class="paper-title">LoopDVR: Looped Transformer for Efficient Dense Visual Recognition</span>
+              </a>
+              <br>
+              <a href="https://siruuui.github.io/">Sirui Liang</a>,
+              <a href="https://xuanlong-yu.github.io/">Xuanlong Yu</a>,
+              <a href="https://capsule2077.github.io/">Longfei Liu</a>,
+              <a href="https://vinthony.github.io/academic/">Xiaodong Cun</a><sup>+</sup>,
+              <strong>Xi Shen</strong>
+              <br>
+              <em>arXiv</em>, 2026
+              <br>
+              <a href="https://siruuui.github.io/LoopDVR/">[Project page]</a> &nbsp;
+              <a href="https://arxiv.org/pdf/2611.32067">[PDF]</a> &nbsp;
+              <a href="https://github.com/Intellindust-AI-Lab/LoopDVR">[Code (GitHub)]</a> &nbsp;
+              <a class="github-button" translate="no" lang="en" href="https://github.com/Intellindust-AI-Lab/LoopDVR" data-icon="octicon-star" data-size="medium" data-show-count="true" data-stars="69"><span class="star-label">Star</span><span class="star-value">69</span></a>
+            </td>
+            </tr>
+
+            <tr>
+            <td>
+              <a class="paper-demo" href="https://github.com/Intellindust-AI-Lab/GTR#overview">
+                <video muted loop playsinline preload="none" poster="images/web/gtr.webp" src="images/web/gtr.mp4"
+                  aria-label="GTR monocular depth reconstructed as driving and indoor point clouds"></video>
+              </a>
+            </td>
+            <td>
+              <a href="https://intellindust-ai-lab.github.io/projects/GTR/">
+                <span class="paper-title">GTR: Gated Token Recurrence for Efficient Dense Prediction</span>
+              </a>
+              <br>
+              <a href="https://fengzheai.com/">Zhe Feng</a>,
+              <a href="https://capsule2077.github.io/">Longfei Liu</a>,
+              Wei Liu,
+              Kai Chen,
+              Jiangang Kong,
+              Wei Zhou,
+              Yifeng Qian,
+              <a href="https://dexiong.me/">Dexiong Chen</a>,
+              <a href="https://xuanlong-yu.github.io/">Xuanlong Yu</a>,
+              <strong>Xi Shen</strong><sup>+</sup>
+              <br>
+              <em>arXiv</em>, 2026
+              <br>
+              <a href="https://intellindust-ai-lab.github.io/projects/GTR/">[Project page]</a> &nbsp;
+              <a href="https://arxiv.org/pdf/2609.26590">[PDF]</a> &nbsp;
+              <a href="https://github.com/Intellindust-AI-Lab/GTR">[Code (GitHub)]</a> &nbsp;
+              <a class="github-button" translate="no" lang="en" href="https://github.com/Intellindust-AI-Lab/GTR" data-icon="octicon-star" data-size="medium" data-show-count="true" data-stars="158"><span class="star-label">Star</span><span class="star-value">158</span></a>
+            </td>
+            </tr>
 
             <tr data-featured="true">
             <td style="padding:20px;width:25%;vertical-align:middle">

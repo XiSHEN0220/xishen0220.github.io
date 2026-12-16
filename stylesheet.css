@@ -810,6 +810,24 @@ body > table > tbody > tr > td {
   padding: 0;
 }
 
+.paper-demo {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  background: #fff;
+}
+
+.paper-demo video,
+.paper-demo picture,
+#publication-list .paper-demo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  padding: 0;
+}
+
 #publication-list img {
   display: block;
   width: 100% !important;
