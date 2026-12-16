@@ -1,14 +1,19 @@
 {
-  "generated_at": "2026-09-03T05:51:54.871Z",
+  "generated_at": "2026-12-16T12:28:50.647Z",
   "repos": {
+    "mael-zys/t2m-gpt": {
+      "stars": 786,
+      "forks": 66,
+      "url": "https://github.com/Mael-zys/T2M-GPT"
+    },
     "intellindust-ai-lab/edgecrafter": {
-      "stars": 329,
-      "forks": 39,
+      "stars": 391,
+      "forks": 52,
       "url": "https://github.com/Intellindust-AI-Lab/EdgeCrafter"
     },
     "intellindust-ai-lab/skel-cf": {
-      "stars": 76,
-      "forks": 4,
+      "stars": 83,
+      "forks": 5,
       "url": "https://github.com/Intellindust-AI-Lab/SKEL-CF"
     },
     "intellindust-ai-lab/sureplus": {
@@ -17,17 +22,17 @@
       "url": "https://github.com/Intellindust-AI-Lab/SUREPlus"
     },
     "intellindust-ai-lab/ft-fsod": {
-      "stars": 54,
-      "forks": 3,
+      "stars": 65,
+      "forks": 6,
       "url": "https://github.com/Intellindust-AI-Lab/FT-FSOD"
     },
     "wleilei/ov-deim": {
-      "stars": 44,
-      "forks": 3,
+      "stars": 55,
+      "forks": 4,
       "url": "https://github.com/wleilei/OV-DEIM"
     },
     "intellindust-ai-lab/fsod-vfm": {
-      "stars": 100,
+      "stars": 107,
       "forks": 6,
       "url": "https://github.com/Intellindust-AI-Lab/FSOD-VFM"
     },
@@ -37,23 +42,23 @@
       "url": "https://github.com/ocean146/SimROD"
     },
     "nifangbaage/explicit-visual-prompt": {
-      "stars": 232,
-      "forks": 16,
+      "stars": 235,
+      "forks": 17,
       "url": "https://github.com/NiFangBaAGe/Explicit-Visual-Prompt"
     },
     "intellindust-ai-lab/deimv2": {
-      "stars": 2011,
-      "forks": 214,
+      "stars": 2131,
+      "forks": 222,
       "url": "https://github.com/Intellindust-AI-Lab/DEIMv2"
     },
     "shihuahuang95/deim": {
-      "stars": 1610,
-      "forks": 202,
+      "stars": 1672,
+      "forks": 210,
       "url": "https://github.com/Intellindust-AI-Lab/DEIM"
     },
     "yutingli0606/htr-vt": {
-      "stars": 135,
-      "forks": 17,
+      "stars": 141,
+      "forks": 19,
       "url": "https://github.com/Intellindust-AI-Lab/HTR-VT"
     },
     "nifangbaage/dattt": {
@@ -62,17 +67,17 @@
       "url": "https://github.com/NiFangBaAGe/DATTT"
     },
     "yutingli0606/sure": {
-      "stars": 76,
-      "forks": 11,
+      "stars": 75,
+      "forks": 12,
       "url": "https://github.com/Intellindust-AI-Lab/SURE"
     },
     "intellindust-ai-lab/ssb-osr": {
-      "stars": 29,
+      "stars": 30,
       "forks": 5,
       "url": "https://github.com/Intellindust-AI-Lab/SSB-OSR"
     },
     "yangtaowang95/tokencut_video": {
-      "stars": 64,
+      "stars": 65,
       "forks": 4,
       "url": "https://github.com/YangtaoWANG95/TokenCut_video"
     },
@@ -81,19 +86,14 @@
       "forks": 11,
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
-    "mael-zys/t2m-gpt": {
-      "stars": 777,
-      "forks": 66,
-      "url": "https://github.com/Mael-zys/T2M-GPT"
-    },
     "winfredy/sadtalker": {
-      "stars": 14062,
-      "forks": 2692,
+      "stars": 14250,
+      "forks": 2731,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
     "dulucas/simlpe": {
-      "stars": 165,
-      "forks": 27,
+      "stars": 171,
+      "forks": 29,
       "url": "https://github.com/dulucas/siMLPe"
     },
     "yingyichen-cyy/nested-co-teaching": {
@@ -102,13 +102,13 @@
       "url": "https://github.com/yingyichen-cyy/Nested-Co-teaching"
     },
     "yangtaowang95/tokencut": {
-      "stars": 341,
-      "forks": 37,
+      "stars": 346,
+      "forks": 36,
       "url": "https://github.com/YangtaoWANG95/TokenCut"
     },
     "xishen0220/segswap": {
       "stars": 53,
-      "forks": 3,
+      "forks": 4,
       "url": "https://github.com/XiSHEN0220/SegSwap"
     },
     "xishen0220/ssr": {
@@ -122,8 +122,8 @@
       "url": "https://github.com/Rykoua/ImageCollation"
     },
     "xishen0220/ransac-flow": {
-      "stars": 451,
-      "forks": 77,
+      "stars": 449,
+      "forks": 78,
       "url": "https://github.com/XiSHEN0220/RANSAC-Flow"
     },
     "hushell/sib_meta_learn": {
@@ -138,7 +138,7 @@
     },
     "xishen0220/artminer": {
       "stars": 114,
-      "forks": 19,
+      "forks": 18,
       "url": "https://github.com/XiSHEN0220/ArtMiner"
     },
     "yyuanad/maan": {
