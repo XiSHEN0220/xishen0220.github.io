@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-16T12:28:50.647Z",
+  "generated_at": "2026-12-17T07:20:57.645Z",
   "repos": {
+    "intellindust-ai-lab/h2-detr": {
+      "stars": 65,
+      "forks": 9,
+      "url": "https://github.com/Intellindust-AI-Lab/H2-DETR"
+    },
+    "intellindust-ai-lab/loopdvr": {
+      "stars": 68,
+      "forks": 10,
+      "url": "https://github.com/Intellindust-AI-Lab/LoopDVR"
+    },
+    "intellindust-ai-lab/gtr": {
+      "stars": 158,
+      "forks": 15,
+      "url": "https://github.com/Intellindust-AI-Lab/GTR"
+    },
     "mael-zys/t2m-gpt": {
       "stars": 786,
       "forks": 66,
@@ -87,7 +102,7 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14250,
+      "stars": 14253,
       "forks": 2731,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
