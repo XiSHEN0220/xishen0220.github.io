@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T06:21:46.730Z",
+  "generated_at": "2026-12-20T06:28:52.543Z",
   "repos": {
     "intellindust-ai-lab/gtr": {
-      "stars": 173,
+      "stars": 177,
       "forks": 15,
       "url": "https://github.com/Intellindust-AI-Lab/GTR"
     },
@@ -102,7 +102,7 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14257,
+      "stars": 14256,
       "forks": 2731,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
