@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-21T07:20:03.326Z",
+  "generated_at": "2026-12-22T07:36:10.528Z",
   "repos": {
     "intellindust-ai-lab/gtr": {
-      "stars": 177,
+      "stars": 183,
       "forks": 15,
       "url": "https://github.com/Intellindust-AI-Lab/GTR"
     },
     "intellindust-ai-lab/h2-detr": {
-      "stars": 81,
+      "stars": 85,
       "forks": 11,
       "url": "https://github.com/Intellindust-AI-Lab/H2-DETR"
     },
     "intellindust-ai-lab/loopdvr": {
-      "stars": 70,
+      "stars": 75,
       "forks": 10,
       "url": "https://github.com/Intellindust-AI-Lab/LoopDVR"
     },
@@ -62,12 +62,12 @@
       "url": "https://github.com/NiFangBaAGe/Explicit-Visual-Prompt"
     },
     "intellindust-ai-lab/deimv2": {
-      "stars": 2131,
+      "stars": 2133,
       "forks": 222,
       "url": "https://github.com/Intellindust-AI-Lab/DEIMv2"
     },
     "shihuahuang95/deim": {
-      "stars": 1673,
+      "stars": 1674,
       "forks": 209,
       "url": "https://github.com/Intellindust-AI-Lab/DEIM"
     },
@@ -102,8 +102,8 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14259,
-      "forks": 2732,
+      "stars": 14260,
+      "forks": 2734,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
     "dulucas/simlpe": {
