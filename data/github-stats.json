@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T07:18:27.816Z",
+  "generated_at": "2026-12-24T07:28:49.333Z",
   "repos": {
     "intellindust-ai-lab/gtr": {
-      "stars": 193,
+      "stars": 194,
       "forks": 17,
       "url": "https://github.com/Intellindust-AI-Lab/GTR"
     },
     "intellindust-ai-lab/h2-detr": {
-      "stars": 87,
+      "stars": 91,
       "forks": 11,
       "url": "https://github.com/Intellindust-AI-Lab/H2-DETR"
     },
@@ -27,7 +27,7 @@
       "url": "https://github.com/Intellindust-AI-Lab/EdgeCrafter"
     },
     "intellindust-ai-lab/skel-cf": {
-      "stars": 85,
+      "stars": 87,
       "forks": 5,
       "url": "https://github.com/Intellindust-AI-Lab/SKEL-CF"
     },
@@ -62,7 +62,7 @@
       "url": "https://github.com/NiFangBaAGe/Explicit-Visual-Prompt"
     },
     "intellindust-ai-lab/deimv2": {
-      "stars": 2134,
+      "stars": 2135,
       "forks": 222,
       "url": "https://github.com/Intellindust-AI-Lab/DEIMv2"
     },
@@ -102,7 +102,7 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14264,
+      "stars": 14267,
       "forks": 2733,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
