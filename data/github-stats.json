@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:58:44.883Z",
+  "generated_at": "2026-12-31T07:58:59.006Z",
   "repos": {
     "intellindust-ai-lab/gtr": {
       "stars": 213,
@@ -7,12 +7,12 @@
       "url": "https://github.com/Intellindust-AI-Lab/GTR"
     },
     "intellindust-ai-lab/h2-detr": {
-      "stars": 105,
+      "stars": 107,
       "forks": 12,
       "url": "https://github.com/Intellindust-AI-Lab/H2-DETR"
     },
     "intellindust-ai-lab/loopdvr": {
-      "stars": 82,
+      "stars": 83,
       "forks": 11,
       "url": "https://github.com/Intellindust-AI-Lab/LoopDVR"
     },
@@ -22,12 +22,12 @@
       "url": "https://github.com/Mael-zys/T2M-GPT"
     },
     "intellindust-ai-lab/edgecrafter": {
-      "stars": 393,
+      "stars": 394,
       "forks": 52,
       "url": "https://github.com/Intellindust-AI-Lab/EdgeCrafter"
     },
     "intellindust-ai-lab/skel-cf": {
-      "stars": 93,
+      "stars": 95,
       "forks": 5,
       "url": "https://github.com/Intellindust-AI-Lab/SKEL-CF"
     },
@@ -103,7 +103,7 @@
     },
     "winfredy/sadtalker": {
       "stars": 14284,
-      "forks": 2734,
+      "forks": 2735,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
     "dulucas/simlpe": {
