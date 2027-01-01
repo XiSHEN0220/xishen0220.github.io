@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T07:58:59.006Z",
+  "generated_at": "2027-01-01T08:28:54.020Z",
   "repos": {
     "intellindust-ai-lab/gtr": {
-      "stars": 213,
+      "stars": 214,
       "forks": 17,
       "url": "https://github.com/Intellindust-AI-Lab/GTR"
     },
@@ -12,7 +12,7 @@
       "url": "https://github.com/Intellindust-AI-Lab/H2-DETR"
     },
     "intellindust-ai-lab/loopdvr": {
-      "stars": 83,
+      "stars": 84,
       "forks": 11,
       "url": "https://github.com/Intellindust-AI-Lab/LoopDVR"
     },
@@ -102,8 +102,8 @@
       "url": "https://github.com/zyhbili/LivelySpeaker"
     },
     "winfredy/sadtalker": {
-      "stars": 14284,
-      "forks": 2735,
+      "stars": 14287,
+      "forks": 2736,
       "url": "https://github.com/OpenTalker/SadTalker"
     },
     "dulucas/simlpe": {
